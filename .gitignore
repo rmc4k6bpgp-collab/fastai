@@ -1,0 +1,7 @@
+.DS_Store
+package-lock.json
+/.playwright-mcp
+/dist
+/docs
+/node_modules
+/tests
